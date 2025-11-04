@@ -1,0 +1,18 @@
+POST http://localhost:8082/send
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hbmEiLCJlbWFpbCI6Im5hbmFAeWFob28uY2giLCJpZCI6IjY4ZTk1NzljNTIyMjk1YTQ4Mzk0N2UxMSIsInN0YXR1cyI6IjAiLCJpYXQiOjE3NjE3ODg0NzEsImV4cCI6MTc2MTc5MjA3MX0.cma8DzhYaVodPn4IaiRLAUMtbAS6qAFtxIJGouNCfJE
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryO93mIVkpVgKVlAYi
+
+------WebKitFormBoundaryO93mIVkpVgKVlAYi
+Content-Disposition: form-data; name="message"
+
+
+------WebKitFormBoundaryO93mIVkpVgKVlAYi
+Content-Disposition: form-data; name="receiverId"
+
+68eab12b522295a483947e21
+------WebKitFormBoundaryO93mIVkpVgKVlAYi
+Content-Disposition: form-data; name="fileMessage"; filename="Forévà.mp4"
+Content-Type: video/mp4
+
+< D:\importants\winrar\Cool_Music\Forévà.mp4
+------WebKitFormBoundaryO93mIVkpVgKVlAYi--
